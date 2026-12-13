@@ -65,10 +65,10 @@ test("four given values must agree with each other", () => {
 });
 
 test("impossible inputs are refused with a reason", () => {
-  assert.throws(() => K.solve({ u: 0, a: 2 }), /at least 3/);
-  assert.throws(() => K.solve({ u: "x", a: 2, t: 3 }), /Not a number/);
-  assert.throws(() => K.solve({ v: 10, u: 0, a: -2 }), /Negative time/);
-  assert.throws(() => K.solve({ u: 0, a: 1, s: -5 }), /No real solution/);
+  assert.throws(() => K.solve({ u: 0, a: 2 }), /ثلاث كميات/);
+  assert.throws(() => K.solve({ u: "x", a: 2, t: 3 }), /ليست رقمًا/);
+  assert.throws(() => K.solve({ v: 10, u: 0, a: -2 }), /الزمن سالب/);
+  assert.throws(() => K.solve({ u: 0, a: 1, s: -5 }), /لا حل حقيقي/);
 });
 
 test("every solved value satisfies all five equations", () => {

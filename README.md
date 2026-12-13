@@ -4,6 +4,10 @@ Uniformly accelerated motion for the Thanawiya physics chapter. Give any three o
 the solver finds the other two, showing the equation each one came from. Every number on the page comes
 from `lib.js`, the file the test suite runs.
 
+The page is Arabic throughout: heading, labels, hints, the step captions and every refusal message.
+Only the quantity symbols (u, v, a, t, s), the equations and the units stay Latin, each inside a
+left-to-right span so a number and its unit never come apart in the right-to-left layout.
+
 Built by **Amer Karim**.
 
 - Live page: https://amerkarim8.github.io/Amer-Karim-Kinematics-Solver/
